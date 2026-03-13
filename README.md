@@ -1,4 +1,4 @@
-# Xamalist (ざまりすと)
+# scratch
 
 「Xamarin 製アプリ一覧アプリ」です。 
 
@@ -30,13 +30,13 @@ UIは XAML(ザムル)というマークアップ言語を使っています。
 ## 始め方
 
 clone したままでは動きません。    
-サーバURLを記述した `Xamalist/Commons/Consts.cs` ファイルを gitignore しているので、     
+サーバURLを記述した `scratch/Commons/Consts.cs` ファイルを gitignore しているので、     
 clone したら そのファイルを作ってサーバURLを記述してください。    
-(サーバ環境は各自 `Microsoft Azure Mobile Apps` を使い用意していただく必要があります。DBのスキーマなどは `Xamalist/BusinessObjects/`下のクラスを参照してください)
+(サーバ環境は各自 `Microsoft Azure Mobile Apps` を使い用意していただく必要があります。DBのスキーマなどは `scratch/BusinessObjects/`下のクラスを参照してください)
 
 ````csharp
 using System;
-namespace Xamalist
+namespace scratch
 {
     // 外部に公開したくない文字列などの設定ファイル
     public static class Consts
