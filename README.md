@@ -1,4 +1,4 @@
-# scratch
+# matplotlib
 
 「Xamarin 製アプリ一覧アプリ」です。 
 
