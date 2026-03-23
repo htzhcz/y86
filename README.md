@@ -1,4 +1,4 @@
-# matplotlib
+# sanyo
 
 「Xamarin 製アプリ一覧アプリ」です。 
 
