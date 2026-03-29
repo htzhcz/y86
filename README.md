@@ -1,4 +1,4 @@
-# sanyo
+# Slackwwe
 
 「Xamarin 製アプリ一覧アプリ」です。 
 
