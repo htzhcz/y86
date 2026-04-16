@@ -1,4 +1,4 @@
-# renge
+# Pebblewatch
 
 「Xamarin 製アプリ一覧アプリ」です。 
 
